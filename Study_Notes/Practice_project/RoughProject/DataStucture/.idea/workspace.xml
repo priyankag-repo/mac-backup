@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d6d9e600-1f4d-48f1-9167-a2ca74309344" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="2zlKGAFdy42BbkGrVKzXtgADes2" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Anagram.executor": "Run",
+    "Application.BalanceParentheses.executor": "Run",
+    "Application.ChocolateDistribution.executor": "Run",
+    "Application.CountTriplet.executor": "Run",
+    "Application.EquilibiriumPoint.executor": "Run",
+    "Application.FirstNonRepeatingCharQueue.executor": "Run",
+    "Application.GetMinElementStack.executor": "Run",
+    "Application.LeftSmlrAndRightGr8.executor": "Run",
+    "Application.LocateStrInStr.executor": "Run",
+    "Application.LongestCommonPrefix.executor": "Run",
+    "Application.LongestSubStrUnRepeatedSet2.executor": "Run",
+    "Application.LongestSubStrUnRepeated_WM.executor": "Run",
+    "Application.MaxInSubArrayOfSizeK.executor": "Run",
+    "Application.MissingNumber.executor": "Run",
+    "Application.NextGreater.executor": "Run",
+    "Application.ProductOArrayExceptSelf_WM.executor": "Run",
+    "Application.QueueUsingStack.executor": "Run",
+    "Application.RearrangeArrayAlternately.executor": "Run",
+    "Application.Sort012.executor": "Run",
+    "Application.StackUsingQueue.executor": "Run",
+    "Application.SubSet.executor": "Run",
+    "Application.SubarrayWithGivenSum.executor": "Run",
+    "Application.ZigZagArray.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "last_opened_file_path": "/Users/pgupta/Documents/Study_Notes/RoughProject/DataStucture/src/linkedList/TwoPointer"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/linkedList/TwoPointer" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="linkedList.TempNode" />
+      <recent name="linkedList.TwoPointer" />
+      <recent name="linkedList.ThreePointer" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.LongestCommonPrefix">
+    <configuration name="Anagram" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="string.Anagram" />
+      <module name="DataStucture" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="string.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LocateStrInStr" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="string.LocateStrInStr" />
+      <module name="DataStucture" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="string.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LongestCommonPrefix" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="string.LongestCommonPrefix" />
+      <module name="DataStucture" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="string.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LongestSubStrUnRepeatedSet2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="string.SW.LongestSubStrUnRepeatedSet2" />
+      <module name="DataStucture" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="string.SW.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LongestSubStrUnRepeated_WM" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="string.SW.LongestSubStrUnRepeated_WM" />
+      <module name="DataStucture" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="string.SW.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.LongestCommonPrefix" />
+        <item itemvalue="Application.LongestSubStrUnRepeatedSet2" />
+        <item itemvalue="Application.LongestSubStrUnRepeated_WM" />
+        <item itemvalue="Application.LocateStrInStr" />
+        <item itemvalue="Application.Anagram" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d6d9e600-1f4d-48f1-9167-a2ca74309344" name="Changes" comment="" />
+      <created>1752300122476</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1752300122476</updated>
+    </task>
+    <servers />
+  </component>
+</project>
